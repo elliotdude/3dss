@@ -1,0 +1,13 @@
+NO ./assets/north_texture.xmp
+SO ./assets/south_texture.xmp
+WE ./assets/west_texture.xmp
+EA ./assets/east_texture.xmp
+
+F 220,100,0
+C 225,30,0
+
+111111
+100101
+101001
+1100N1
+111111

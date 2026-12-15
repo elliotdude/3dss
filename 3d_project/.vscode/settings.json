@@ -1,0 +1,18 @@
+{
+    "C_Cpp.default.compilerPath": "/usr/bin/gcc",
+    "C_Cpp.default.cStandard": "c11",
+    "C_Cpp.default.intelliSenseMode": "linux-gcc-x64",
+    "C_Cpp.default.includePath": [
+        "${workspaceFolder}/include",
+        "${workspaceFolder}/lib/libft",
+        "${workspaceFolder}/lib/MLX42/include",
+        "${workspaceFolder}/lib/MLX42/include/MLX42",
+        "${workspaceFolder}/**"
+    ],
+    "files.associations": {
+        "*.h": "c"
+    },
+    "editor.tabSize": 4,
+    "editor.insertSpaces": true,
+    "cmake.sourceDirectory": "/home/elliot/projects/3d_project/lib/MLX42"
+}

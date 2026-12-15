@@ -1,0 +1,24 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Cub3D",
+            "type": "process",
+            "command": "/usr/bin/make",
+            "args": [
+                "-B",
+                "CFLAGS=-Wall -Wextra -Werror -g -O0"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
